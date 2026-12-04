@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,934 · **Forks**: 1,781 · **Open issues**: 706 · **Contributors**: 153
+- **Stars**: 14,951 · **Forks**: 1,782 · **Open issues**: 710 · **Contributors**: 153
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 1200 · **Open PRs**: 65 · **Closed issues**: 621 · **Open issues**: 85 · **Commits**: 3293
+- **Releases**: 24 · **Merged PRs**: 1200 · **Open PRs**: 69 · **Closed issues**: 622 · **Open issues**: 88 · **Commits**: 3293
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 32 | 28 | 20 | 29 | 51 |
-| last60d | 2026-10-03 | 0 | 161 | 61 | 97 | 51 | 172 |
-| 90d | 2026-09-03 | 2 | 332 | 65 | 222 | 80 | 384 |
-| last180d | 2026-06-05 | 7 | 812 | 65 | 472 | 85 | 1221 |
-| 360d | 2025-12-07 | 20 | 1141 | 65 | 621 | 85 | 2171 |
-| last720d | 2024-12-12 | 24 | 1200 | 65 | 621 | 85 | 3293 |
+| 30d | 2026-11-04 | 0 | 32 | 32 | 20 | 25 | 51 |
+| last60d | 2026-10-05 | 0 | 155 | 61 | 91 | 53 | 172 |
+| 90d | 2026-09-05 | 2 | 322 | 69 | 218 | 83 | 384 |
+| last180d | 2026-06-07 | 7 | 812 | 69 | 473 | 88 | 1221 |
+| 360d | 2025-12-09 | 20 | 1141 | 69 | 622 | 88 | 2171 |
+| last720d | 2024-12-14 | 24 | 1200 | 69 | 622 | 88 | 3293 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for semantica lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:33:30Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:52:50Z._
