@@ -14,11 +14,11 @@ x install semantica
 
 ## Code insight
 
-Total: **401,698** lines of code across **1186** files in the top 5 languages.
+Total: **403,659** lines of code across **1193** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 353,976 | 20,161 | 60,892 | 1023 |
+| Python | 355,935 | 20,289 | 61,281 | 1030 |
 | Tsx | 20,589 | 315 | 1,548 | 46 |
 | TypeScript | 11,945 | 297 | 1,344 | 65 |
 | Json | 6,875 | 0 | 5 | 12 |
@@ -26,13 +26,13 @@ Total: **401,698** lines of code across **1186** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.3 / 10**
+Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (4/10) — Found 11/23 approved changesets -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Signed-Releases** (3/10) — 2 out of the last 5 releases have a total of 2 signed artifacts.
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Signed-Releases** (4/10) — 3 out of the last 5 releases have a total of 3 signed artifacts.
 
 ## Source
 
@@ -42,37 +42,37 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.7.0` (2026-09-22)
-- **Last commit**: 2026-11-28
+- **Latest**: `v0.8.0` (2026-12-08)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 14,987 · **Forks**: 1,795 · **Open issues**: 713 · **Contributors**: 153
+- **Stars**: 14,997 · **Forks**: 1,799 · **Open issues**: 714 · **Contributors**: 153
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 1200 · **Open PRs**: 75 · **Closed issues**: 622 · **Open issues**: 91 · **Commits**: 3293
+- **Releases**: 25 · **Merged PRs**: 1211 · **Open PRs**: 73 · **Closed issues**: 623 · **Open issues**: 91 · **Commits**: 3304
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 21 | 37 | 11 | 26 | 31 |
-| last60d | 2026-10-09 | 0 | 123 | 65 | 80 | 54 | 147 |
-| 90d | 2026-09-09 | 1 | 293 | 75 | 201 | 77 | 324 |
-| last180d | 2026-06-11 | 7 | 792 | 75 | 473 | 91 | 1153 |
-| 360d | 2025-12-13 | 20 | 1118 | 75 | 622 | 91 | 2100 |
-| last720d | 2024-12-18 | 24 | 1200 | 75 | 622 | 91 | 3293 |
+| 30d | 2026-11-09 | 1 | 29 | 32 | 12 | 25 | 42 |
+| last60d | 2026-10-10 | 1 | 129 | 54 | 78 | 49 | 158 |
+| 90d | 2026-09-10 | 2 | 294 | 73 | 187 | 76 | 335 |
+| last180d | 2026-06-12 | 8 | 799 | 73 | 474 | 91 | 1164 |
+| 360d | 2025-12-14 | 21 | 1129 | 73 | 623 | 91 | 2111 |
+| last720d | 2024-12-19 | 25 | 1211 | 73 | 623 | 91 | 3304 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [semantica-0.7.0-py3-none-any.whl](https://github.com/semantica-agi/semantica/releases/download/v0.7.0/semantica-0.7.0-py3-none-any.whl) | 2.6 MiB | `other` |
-| [semantica-0.7.0-py3-none-any.whl.sigstore.json](https://github.com/semantica-agi/semantica/releases/download/v0.7.0/semantica-0.7.0-py3-none-any.whl.sigstore.json) | 10.9 KiB | `other` |
-| [semantica-0.7.0.tar.gz](https://github.com/semantica-agi/semantica/releases/download/v0.7.0/semantica-0.7.0.tar.gz) | 2.6 MiB | `native/unknown` |
-| [semantica-0.7.0.tar.gz.sigstore.json](https://github.com/semantica-agi/semantica/releases/download/v0.7.0/semantica-0.7.0.tar.gz.sigstore.json) | 10.8 KiB | `other` |
+| [semantica-0.8.0-py3-none-any.whl](https://github.com/semantica-agi/semantica/releases/download/v0.8.0/semantica-0.8.0-py3-none-any.whl) | 2.8 MiB | `other` |
+| [semantica-0.8.0-py3-none-any.whl.sigstore.json](https://github.com/semantica-agi/semantica/releases/download/v0.8.0/semantica-0.8.0-py3-none-any.whl.sigstore.json) | 10.7 KiB | `other` |
+| [semantica-0.8.0.tar.gz](https://github.com/semantica-agi/semantica/releases/download/v0.8.0/semantica-0.8.0.tar.gz) | 2.9 MiB | `native/unknown` |
+| [semantica-0.8.0.tar.gz.sigstore.json](https://github.com/semantica-agi/semantica/releases/download/v0.8.0/semantica-0.8.0.tar.gz.sigstore.json) | 10.7 KiB | `other` |
 
 ## Improve this data
 
@@ -83,4 +83,4 @@ Install metadata for semantica lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T10:48:04Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:04:02Z._
