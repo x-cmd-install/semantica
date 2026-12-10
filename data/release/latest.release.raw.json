@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2904701,
       "digest": "sha256:639b94b077f2bfb309f80743d6d7e912d6ec6accbb5fb7a044f007495d70cdc8",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-08T20:22:53Z",
       "updated_at": "2026-12-08T20:22:54Z",
       "browser_download_url": "https://github.com/semantica-agi/semantica/releases/download/v0.8.0/semantica-0.8.0-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10939,
       "digest": "sha256:ef093764d17e1f90d87a6336e1593f189c1b32160fbdde32c239e9741c2c15ba",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-08T20:22:53Z",
       "updated_at": "2026-12-08T20:22:54Z",
       "browser_download_url": "https://github.com/semantica-agi/semantica/releases/download/v0.8.0/semantica-0.8.0-py3-none-any.whl.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3001786,
       "digest": "sha256:539514c085bb4cf6ec7fdf420294d043e4fddcbf3f2fee8e42a2c28156dddfc2",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-08T20:22:53Z",
       "updated_at": "2026-12-08T20:22:54Z",
       "browser_download_url": "https://github.com/semantica-agi/semantica/releases/download/v0.8.0/semantica-0.8.0.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10986,
       "digest": "sha256:a38ca593e7381b6584861cfc2a1a3776031b961bbe6f7dafa8d910b9d6363d81",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-08T20:22:53Z",
       "updated_at": "2026-12-08T20:22:53Z",
       "browser_download_url": "https://github.com/semantica-agi/semantica/releases/download/v0.8.0/semantica-0.8.0.tar.gz.sigstore.json"
