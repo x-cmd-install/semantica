@@ -14,11 +14,11 @@ x install semantica
 
 ## Code insight
 
-Total: **406,823** lines of code across **1204** files in the top 5 languages.
+Total: **407,452** lines of code across **1205** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 359,097 | 20,333 | 61,908 | 1041 |
+| Python | 359,726 | 20,338 | 62,049 | 1042 |
 | Tsx | 20,589 | 315 | 1,548 | 46 |
 | TypeScript | 11,945 | 297 | 1,344 | 65 |
 | Json | 6,876 | 0 | 5 | 12 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,009 · **Forks**: 1,801 · **Open issues**: 716 · **Contributors**: 158
+- **Stars**: 15,021 · **Forks**: 1,806 · **Open issues**: 718 · **Contributors**: 159
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 1225 · **Open PRs**: 60 · **Closed issues**: 633 · **Open issues**: 83 · **Commits**: 3318
+- **Releases**: 25 · **Merged PRs**: 1226 · **Open PRs**: 61 · **Closed issues**: 635 · **Open issues**: 83 · **Commits**: 3319
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 41 | 20 | 19 | 20 | 56 |
-| last60d | 2026-10-11 | 1 | 139 | 41 | 84 | 42 | 172 |
-| 90d | 2026-09-11 | 2 | 297 | 60 | 192 | 68 | 349 |
-| last180d | 2026-06-13 | 8 | 807 | 60 | 484 | 83 | 1178 |
-| 360d | 2025-12-15 | 21 | 1142 | 60 | 633 | 83 | 2125 |
-| last720d | 2024-12-20 | 25 | 1225 | 60 | 633 | 83 | 3318 |
+| 30d | 2026-11-11 | 1 | 42 | 21 | 21 | 20 | 57 |
+| last60d | 2026-10-12 | 1 | 139 | 41 | 86 | 42 | 173 |
+| 90d | 2026-09-12 | 2 | 296 | 61 | 194 | 68 | 350 |
+| last180d | 2026-06-14 | 8 | 807 | 61 | 486 | 83 | 1179 |
+| 360d | 2025-12-16 | 21 | 1138 | 61 | 635 | 83 | 2126 |
+| last720d | 2024-12-21 | 25 | 1226 | 61 | 635 | 83 | 3319 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for semantica lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:46:26Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:53:13Z._
