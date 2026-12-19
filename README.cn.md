@@ -26,13 +26,13 @@ x install semantica
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.9 / 10**
+总评分: **7.7 / 10**
 
 评分最低的几项:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Signed-Releases** (4/10) — 3 out of the last 5 releases have a total of 3 signed artifacts.
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
 
 ## 源代码
 
@@ -48,7 +48,7 @@ x install semantica
 
 ## 流行度
 
-- **Star**: 15,113 · **Fork**: 1,816 · **开放 issue**: 720 · **贡献者**: 159
+- **Star**: 15,122 · **Fork**: 1,817 · **开放 issue**: 720 · **贡献者**: 159
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install semantica
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 28 | 30 | 11 | 17 | 41 |
-| last60d | 2026-10-19 | 1 | 123 | 53 | 74 | 37 | 149 |
-| 90d | 2026-09-19 | 2 | 266 | 75 | 185 | 65 | 302 |
-| last180d | 2026-06-21 | 8 | 771 | 77 | 485 | 85 | 1130 |
-| 360d | 2025-12-23 | 21 | 1116 | 77 | 635 | 85 | 2055 |
-| last720d | 2024-12-28 | 25 | 1226 | 77 | 635 | 85 | 3319 |
+| 30d | 2026-11-19 | 1 | 28 | 30 | 11 | 17 | 41 |
+| last60d | 2026-10-20 | 1 | 118 | 51 | 71 | 36 | 149 |
+| 90d | 2026-09-20 | 2 | 263 | 75 | 181 | 64 | 302 |
+| last180d | 2026-06-22 | 8 | 756 | 77 | 484 | 85 | 1130 |
+| 360d | 2025-12-24 | 21 | 1116 | 77 | 635 | 85 | 2055 |
+| last720d | 2024-12-29 | 25 | 1226 | 77 | 635 | 85 | 3319 |
 
 ## Release 资产
 
@@ -83,4 +83,4 @@ semantica 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T05:02:27Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T04:54:36Z._
