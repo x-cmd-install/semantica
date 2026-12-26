@@ -31,8 +31,8 @@ Overall score: **7.9 / 10**
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (2/10) — 8 existing vulnerabilities detected
 - **Signed-Releases** (4/10) — 3 out of the last 5 releases have a total of 3 signed artifacts.
+- **Vulnerabilities** (2/10) — 8 existing vulnerabilities detected
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,174 · **Forks**: 1,821 · **Open issues**: 727 · **Contributors**: 162
+- **Stars**: 15,179 · **Forks**: 1,822 · **Open issues**: 727 · **Contributors**: 161
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 1259 · **Open PRs**: 50 · **Closed issues**: 642 · **Open issues**: 85 · **Commits**: 3352
+- **Releases**: 25 · **Merged PRs**: 1258 · **Open PRs**: 51 · **Closed issues**: 642 · **Open issues**: 85 · **Commits**: 3352
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 34 | 25 | 11 | 17 | 61 |
-| last60d | 2026-10-26 | 1 | 106 | 34 | 61 | 36 | 147 |
-| 90d | 2026-09-26 | 1 | 255 | 50 | 162 | 63 | 286 |
-| last180d | 2026-06-28 | 8 | 762 | 50 | 491 | 85 | 1090 |
-| 360d | 2025-12-30 | 21 | 1143 | 50 | 642 | 85 | 2040 |
-| last720d | 2025-01-04 | 25 | 1259 | 50 | 642 | 85 | 3352 |
+| 30d | 2026-11-26 | 1 | 34 | 26 | 11 | 16 | 61 |
+| last60d | 2026-10-27 | 1 | 105 | 34 | 60 | 36 | 147 |
+| 90d | 2026-09-27 | 1 | 251 | 51 | 157 | 63 | 286 |
+| last180d | 2026-06-29 | 8 | 752 | 51 | 491 | 85 | 1090 |
+| 360d | 2025-12-31 | 21 | 1141 | 51 | 642 | 85 | 2040 |
+| last720d | 2025-01-05 | 25 | 1258 | 51 | 642 | 85 | 3352 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for semantica lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:42:50Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:38:03Z._
