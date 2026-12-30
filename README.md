@@ -14,11 +14,11 @@ x install semantica
 
 ## Code insight
 
-Total: **410,569** lines of code across **1223** files in the top 5 languages.
+Total: **410,654** lines of code across **1224** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 362,742 | 20,493 | 62,622 | 1060 |
+| Python | 362,827 | 20,493 | 62,634 | 1061 |
 | Tsx | 20,589 | 315 | 1,548 | 46 |
 | TypeScript | 11,945 | 297 | 1,344 | 65 |
 | Json | 6,973 | 0 | 5 | 12 |
@@ -26,7 +26,7 @@ Total: **410,569** lines of code across **1223** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.9 / 10**
+Overall score: **7.7 / 10**
 
 Lowest-scoring checks:
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.8.0` (2026-12-08)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-30
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 15,207 · **Forks**: 1,830 · **Open issues**: 730 · **Contributors**: 162
+- **Stars**: 15,215 · **Forks**: 1,831 · **Open issues**: 731 · **Contributors**: 163
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 1274 · **Open PRs**: 52 · **Closed issues**: 651 · **Open issues**: 79 · **Commits**: 3368
+- **Releases**: 25 · **Merged PRs**: 1277 · **Open PRs**: 52 · **Closed issues**: 652 · **Open issues**: 79 · **Commits**: 3371
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 44 | 28 | 17 | 10 | 75 |
-| last60d | 2026-10-30 | 1 | 102 | 34 | 52 | 25 | 132 |
-| 90d | 2026-09-30 | 1 | 242 | 52 | 128 | 47 | 263 |
-| last180d | 2026-07-02 | 7 | 766 | 52 | 500 | 79 | 1085 |
-| 360d | 2026-01-03 | 21 | 1154 | 52 | 647 | 79 | 2028 |
-| last720d | 2025-01-08 | 25 | 1274 | 52 | 651 | 79 | 3368 |
+| 30d | 2026-11-30 | 1 | 44 | 28 | 18 | 9 | 78 |
+| last60d | 2026-10-31 | 1 | 101 | 33 | 52 | 25 | 135 |
+| 90d | 2026-10-01 | 1 | 239 | 52 | 127 | 47 | 266 |
+| last180d | 2026-07-03 | 7 | 768 | 52 | 501 | 79 | 1088 |
+| 360d | 2026-01-04 | 21 | 1155 | 52 | 648 | 79 | 2031 |
+| last720d | 2025-01-09 | 25 | 1277 | 52 | 652 | 79 | 3371 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for semantica lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:55:31Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T05:59:19Z._
